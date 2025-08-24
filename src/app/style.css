@@ -1,0 +1,31 @@
+.input-fields{
+    display: block;
+    margin: auto;
+    height: 30px;
+    width: 300px;
+    padding: 0 10px;
+    margin-bottom: 10px;
+}
+.btn{
+    background-color: skyblue;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 300px;
+    margin-left: 610px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.add-user{
+    margin-top: 100px;
+    text-align: -webkit-center;
+}
+.user-item{
+    display: flex;
+    justify-content: space-between;
+    margin: 10px;
+    padding: 10px;
+    border: 1px solid black;
+    width: 500px;
+    border-radius: 5px;
+}
